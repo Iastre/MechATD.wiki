@@ -4,7 +4,11 @@
 
 # Gameplay
 
-Gameplay is 2D top-down tile-based. The character will be controlled by the arrow keys. Most interaction is done by pushing objects (as in Sokoban) or walking over objects (i.e., collectibles). I'm leaning towards using SHIFT or SPACE to interact with a **tower**, **robot**, or **factory**.
+**2D top-down tile-base** describes a game where the character can move in all four directions. There is no gravity (except for cross-overs like Rocks & Diamonds), and each element (including the player) takes up one tile. I enjoy the style because it keeps it simpler while still being configurable and engaging.
+
+**Tower Defense (TD)** describes a game where the goal is to keep your foe from reaching your base. You do this by constructing towers along the route the enemies follow. These towers automatically shoot the enemies (giving you more resources), and your main job is to upgrade towers or build new ones as more resources become available.
+
+For this game, gameplay is 2D top-down tile-based. The character will be controlled by the arrow keys. Most interaction is done by pushing objects (as in Sokoban) or walking over objects (i.e., collectibles). I'm leaning towards using SHIFT or SPACE to interact with a **tower**, **robot**, or **factory**.
 
 **Towers**, as per TD games, stay in one spot and shoot at enemies that come too close. Traditionally there are many different types of towers with different styles of attack. For example, one tower could fire shots on a timer at the nearest **enemy**. Another tower would continuously shoot a stream of gases that doesn't harm the enemy but makes it travel slower. Yet another kind of tower fires on a long timer, dealing area damage but with poor aim. The possibilities are almost endless.
 
