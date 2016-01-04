@@ -4,4 +4,3 @@ A game idea I came up with. It will merge the genres of tile-based puzzle solvin
 
 * [Gameplay](https://github.com/Iastre/MechATD/wiki/Gameplay)
 * Language/Platform
-* Components
