@@ -1,3 +1,7 @@
+[Home](https://github.com/Iastre/MechATD/wiki)
+
+***
+
 # Gameplay
 
 Gameplay is 2D top-down tile-based. The character will be controlled by the arrow keys. Most interaction is done by pushing objects (as in Sokoban) or walking over objects (i.e., collectibles). I'm leaning towards using SHIFT or SPACE to interact with a **tower**, **robot**, or **factory**.
@@ -11,3 +15,7 @@ Gameplay is 2D top-down tile-based. The character will be controlled by the arro
 **Factories** are also foggy in my mind. I think this will be a place where you can develop **components** depending on your skill level. I might even make it so your character gains 'levels', enabling him (or her) to create and use bigger and better components.
 
 **Components** are pretty close to the heart of my ideal. Components are used to construct towers and robots. For instance, a basic robot could have an engine component (determining movement speed), a weapon component (what kind of weapon it shoots) and a controller component (how smart its AI is). A tower could have weapon, weapon speed, and armor, to pick a few examples. There will be many different components, and the game will be designed in a way that allows the user to combine components any way that makes sense.
+
+***
+
+[Home](https://github.com/Iastre/MechATD/wiki)
